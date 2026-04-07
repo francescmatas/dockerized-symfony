@@ -1,0 +1,12 @@
+security:
+  providers:
+    in_memory: { memory: null }
+
+  firewalls:
+    orders_api:
+      pattern: ^/api/orders
+      stateless: true
+      custom_authenticator: App\Infrastructure\Security\JwtCookieAuthenticator
+
+  access_control:
+    - { path: ^/api/orders, roles: IS_AUTHENTICATED_ANONYMOUSLY }

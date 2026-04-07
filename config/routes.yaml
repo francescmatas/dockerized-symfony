@@ -1,0 +1,11 @@
+api_identity:
+  resource:
+    path: '../src/UI/'
+    namespace: App\UI
+  type: attribute
+
+api_home:
+  resource:
+    path: '../src/Shared/UI'
+    namespace: App\Shared\UI
+  type: attribute

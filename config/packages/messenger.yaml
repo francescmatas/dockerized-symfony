@@ -1,0 +1,11 @@
+framework:
+  messenger:
+    transports:
+      async:
+        dsn: "amqp://user:password@rabbitmq:5672/%2f/messages"
+        options:
+          vhost: /
+          exchange:
+            name: messages
+            type: direct
+    routing:
